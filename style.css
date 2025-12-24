@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #eef2f5;
+}
+
+input { display: none; }
+
+/* PAGE CONTROL */
+.menuPage { display: none; }
+#menu:checked ~ .menuPage { display: block; }
+#menu:checked ~ .home { display: none; }
+
+/* HOME */
+.home {
+  display: flex;
+  height: 100vh;
+}
+.home-left {
+  flex: 1;
+  padding: 80px;
+  background: #e3f2fd;
+}
+.home-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.btn {
+  padding: 14px 34px;
+  background: #4f6d7a;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* CATEGORY CARDS */
+.menu-cards {
+  text-align: center;
+  padding: 40px;
+}
+.menu-card {
+  width: 260px;
+  background: white;
+  margin: 20px;
+  display: inline-block;
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+  cursor: pointer;
+  overflow: hidden;
+}
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.menu-card h3 {
+  padding: 15px;
+}
+
+/* MENU SECTIONS */
+.menu-section {
+  display: none;
+  padding: 30px;
+  text-align: center;
+}
+
+#cards:checked ~ .menuPage .menu-cards { display: block; }
+#cards:checked ~ .menuPage .menu-section { display: none; }
+
+#breakfast:checked ~ .menuPage .breakfast,
+#lunch:checked ~ .menuPage .lunch,
+#dinner:checked ~ .menuPage .dinner {
+  display: block;
+}
+#breakfast:checked ~ .menuPage .menu-cards,
+#lunch:checked ~ .menuPage .menu-cards,
+#dinner:checked ~ .menuPage .menu-cards {
+  display: none;
+}
+
+/* SUB TABS */
+.subtabs label {
+  margin: 0 8px;
+  padding: 8px 20px;
+  background: #cfd8dc;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  margin-top: 20px;
+}
+.card {
+  width: 240px;
+  background: white;
+  margin: 12px;
+  display: inline-block;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.card p {
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* HIDE GROUPS */
+.veg, .nonveg, .tiffins { display: none; }
+
+/* LUNCH LOGIC */
+#lveg:checked ~ .cards .veg { display: block; }
+#lnonveg:checked ~ .cards .nonveg { display: block; }
+
+/* DINNER LOGIC */
+#dt:checked ~ .cards .tiffins { display: block; }
+#dv:checked ~ .cards .veg { display: block; }
+#dn:checked ~ .cards .nonveg { display: block; }
+
+/* BACK */
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  cursor: pointer;
+  color: #4f6d7a;
+}

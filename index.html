@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spice Villa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE STATES -->
+<input type="radio" name="page" id="home" checked>
+<input type="radio" name="page" id="menu">
+
+<!-- MENU VIEW STATES -->
+<input type="radio" name="view" id="cards" checked>
+<input type="radio" name="view" id="breakfast">
+<input type="radio" name="view" id="lunch">
+<input type="radio" name="view" id="dinner">
+
+<!-- ================= HOME ================= -->
+<div class="home">
+  <div class="home-left">
+    <h1>Spice Villa</h1>
+    <p>Authentic • Hygienic • Home Style Food</p>
+    <label for="menu" class="btn">View Menu</label>
+  </div>
+  <div class="home-right">
+    <img src="hero-food.jpeg" alt="Food">
+  </div>
+</div>
+
+<!-- ================= MENU ================= -->
+<div class="menuPage">
+
+<header>
+  <label for="home" class="back">← Home</label>
+  <h2>Our Menu</h2>
+</header>
+
+<!-- ================= CATEGORY CARDS ================= -->
+<div class="menu-cards">
+  <label for="breakfast" class="menu-card">
+    <img src="alltiffin.jpg">
+    <h3>Breakfast</h3>
+  </label>
+
+  <label for="lunch" class="menu-card">
+    <img src="rice.jpg">
+    <h3>Lunch</h3>
+  </label>
+
+  <label for="dinner" class="menu-card">
+    <img src="dinner.jpg">
+    <h3>Dinner</h3>
+  </label>
+</div>
+
+<!-- ================= BREAKFAST ================= -->
+<div class="menu-section breakfast">
+  <h3>Breakfast Menu</h3>
+
+  <div class="cards">
+    <div class="card"><img src="idly.jpg"><p>Idly – ₹40</p></div>
+    <div class="card"><img src="dosa.jpg"><p>Dosa – ₹50</p></div>
+    <div class="card"><img src="onion-dosa.jpg"><p>Onion Dosa – ₹60</p></div>
+    <div class="card"><img src="masala-dosa.jpg"><p>Masala Dosa – ₹70</p></div>
+    <div class="card"><img src="paneer-dosa.jpg"><p>Paneer Dosa – ₹80</p></div>
+    <div class="card"><img src="upma.jpg"><p>Upma – ₹20</p></div>
+    <div class="card"><img src="wada.jpg"><p>Wada – ₹20</p></div>
+  </div>
+
+  <label for="cards" class="back">← Back</label>
+</div>
+
+<!-- ================= LUNCH ================= -->
+<div class="menu-section lunch">
+  <h3>Lunch Menu</h3>
+
+  <!-- LUNCH TYPE -->
+  <input type="radio" name="lunchType" id="lveg" checked>
+  <input type="radio" name="lunchType" id="lnonveg">
+
+  <div class="subtabs">
+    <label for="lveg">Veg</label>
+    <label for="lnonveg">Non-Veg</label>
+  </div>
+
+  <div class="cards">
+    <div class="veg">
+      <div class="card"><img src="rice.jpg"><p>Veg Meals – ₹150</p></div>
+      <div class="card"><img src="curd-rice.jpg"><p>Curd Rice – ₹60</p></div>
+      <div class="card"><img src="sambar-rice.jpg"><p>Sambar Rice – ₹40</p></div>
+      <div class="card"><img src="veg-fried-rice.jpg"><p>Veg Fried Rice – ₹150</p></div>
+    </div>
+
+    <div class="nonveg">
+      <div class="card"><img src="white-rice.jpg"><p>White Rice – ₹50</p></div>
+      <div class="card"><img src="chicken-fry.jpg"><p>Chicken Fry – ₹130</p></div>
+      <div class="card"><img src="chicken-curry.jpg"><p>Chicken Curry – ₹140</p></div>
+      <div class="card"><img src="fish-fry.jpg"><p>Fish Fry – ₹100</p></div>
+      <div class="card"><img src="fish-curry.jpg"><p>Fish Curry – ₹150</p></div>
+      <div class="card"><img src="mutton-curry.png"><p>Mutton Curry – ₹180</p></div>
+      <div class="card"><img src="prawn-fry.jpg"><p>Prawn Fry – ₹170</p></div>
+      <div class="card"><img src="prawn-curry.jpg"><p>Prawn Curry – ₹160</p></div>
+    </div>
+  </div>
+
+  <label for="cards" class="back">← Back</label>
+</div>
+
+<!-- ================= DINNER ================= -->
+<div class="menu-section dinner">
+  <h3>Dinner Menu</h3>
+
+  <!-- DINNER TYPE -->
+  <input type="radio" name="dinnerType" id="dt" checked>
+  <input type="radio" name="dinnerType" id="dv">
+  <input type="radio" name="dinnerType" id="dn">
+
+  <div class="subtabs">
+    <label for="dt">Tiffins</label>
+    <label for="dv">Veg</label>
+    <label for="dn">Non-Veg</label>
+  </div>
+
+  <div class="cards">
+    <div class="tiffins">
+      <div class="card"><img src="idly.jpg"><p>Idly – ₹40</p></div>
+    <div class="card"><img src="dosa.jpg"><p>Dosa – ₹50</p></div>
+    <div class="card"><img src="onion-dosa.jpg"><p>Onion Dosa – ₹60</p></div>
+    <div class="card"><img src="masala-dosa.jpg"><p>Masala Dosa – ₹70</p></div>
+    <div class="card"><img src="paneer-dosa.jpg"><p>Paneer Dosa – ₹80</p></div>
+    <div class="card"><img src="parota.jpg"><p>Parota - ₹50</p></div>
+  </div>
+
+     <div class="veg">
+      <div class="card"><img src="rice.jpg"><p>Veg Meals – ₹150</p></div>
+      <div class="card"><img src="curd-rice.jpg"><p>Curd Rice – ₹60</p></div>
+      <div class="card"><img src="sambar-rice.jpg"><p>Sambar Rice – ₹40</p></div>
+      <div class="card"><img src="veg-fried-rice.jpg"><p>Veg Fried Rice – ₹150</p></div>
+    </div>
+
+
+    <div class="nonveg">
+      <div class="card"><img src="white-rice.jpg"><p>White Rice – ₹50</p></div>
+      <div class="card"><img src="chicken-fry.jpg"><p>Chicken Fry – ₹130</p></div>
+      <div class="card"><img src="chicken-curry.jpg"><p>Chicken Curry – ₹140</p></div>
+      <div class="card"><img src="fish-fry.jpg"><p>Fish Fry – ₹100</p></div>
+      <div class="card"><img src="fish-curry.jpg"><p>Fish Curry – ₹150</p></div>
+      <div class="card"><img src="mutton-curry.png"><p>Mutton Curry – ₹180</p></div>
+      <div class="card"><img src="prawn-fry.jpg"><p>Prawn Fry – ₹170</p></div>
+      <div class="card"><img src="prawn-curry.jpg"><p>Prawn Curry – ₹160</p></div>
+    </div>
+  </div>
+
+  <label for="cards" class="back">← Back</label>
+</div>
+
+</div>
+
+</body>
+</html>
